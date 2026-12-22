@@ -1,11 +1,11 @@
 {
-  "version": "84.0.0",
-  "notes": "Arkaiv update 84.0.0",
+  "version": "85.0.0",
+  "notes": "Arkaiv update 85.0.0",
   "pub_date": "2024-09-13T09:55:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbms0bHN6ajlEbmFXRER6bUtXOVhNL0x6VUwvM0pmRHB6Y252REdDRnQ4L2x2Mm52R2YyWEd1OUR4UVVlYXErWXpnam9TMkFTemtBbTdjQUk1bzBWQ1BTQmEyM1ZBTkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODQxMDUzCWZpbGU6QXJrYWl2Xzg0LjAuMF94NjRfZW4tVVMubXNpLnppcApIL2RXczJwR0tIZDJSYk1haWYzSDE1dHloS0F5cExNb09lOFYrVDBLWmE0YW5UWFFJMzk5Q3k0YnRZWmhXWVJMeGJ6UkxRZGZNQkVMZnBNV0FVNHVDdz09Cg==",
-      "url": "https://github.com/adygabor98/Arkaiv-installation/releases/download/84.0.0/Arkaiv_84.0.0_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbms0bHN6ajlEblVpZldDUldpRGFDU3JvSU5salFXb0I3Rjg5WXp1a09leDUwN0hrQ3g4TVQ2VGE1ckFza2VucDIxQkhnVFNEbXI0MHRQRnFYOHN1WVBaWnAvV2ZwSkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMwODczCWZpbGU6QXJrYWl2Xzg1LjAuMF94NjRfZW4tVVMubXNpLnppcAoxSDRwdWJrWFJJVWVkRmNUUkVaU0tiL2RKT2NveklZZEVFZUxURDhaUUx3SDBMSkQzdmc5T0U5bDN6ak0xUDVRTC9TWE1TNnphL01RR0I4QXRrUThBZz09Cg==",
+      "url": "https://github.com/adygabor98/Arkaiv-installation/releases/download/85.0.0/Arkaiv_85.0.0_x64_en-US.msi.zip"
     }
   }
 }
